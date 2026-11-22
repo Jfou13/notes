@@ -1,8 +1,9 @@
 # subfinder
 
+## utilisation
 ```bash
-┌──(root㉿kaljfou)-[~]
-└─# subfinder -d domaine.fr
+subfinder -d domaine.fr
+
 
                __    _____           __
    _______  __/ /_  / __(_)___  ____/ /__  _____
@@ -22,4 +23,10 @@ webcheck.domaine.fr
 uptime.domaine.fr
 www.domaine.fr
 [INF] Found 18 subdomains for domaine.fr in 5 seconds 205 milliseconds
+```
+
+## update
+
+```shell
+subfinder -up
 ```
