@@ -5,7 +5,7 @@ Voir aussi `rustscan`
 ## classique
 
 ```shell
-nmap -sC -sV -T4 -p- {target_IP}
+nmap -sC -sV --reason -T4 -p- {target_IP}
 nmap -sVC -T4 -p- {target_IP}
 nmap -sVC -T4 -A -Pn {target_IP}
 ```
