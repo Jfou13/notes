@@ -1,6 +1,6 @@
 # Detecting Unmanaged PowerShell/C-Sharp Injection
 
-## system informer
+## system informer (ancien Process Hacker)
 
 https://systeminformer.io/
 
