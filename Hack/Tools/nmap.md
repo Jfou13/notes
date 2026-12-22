@@ -13,9 +13,8 @@ nmap -sVC -T4 -A -Pn {target_IP}
 ## rapide
 
 ```shell
-ports=$(nmap -p- --min-rate=1000 -T4 {target_IP} | grep '^[0-9]' | cut -d '/' -f 1 | tr '\n' ',' | sed s/,$//)
-echo $ports
-nmap -p$ports -sV {target_IP}
+target_IP=1.2.3.4; ports=$(nmap -p- --min-rate=1000 -T4 "$target_IP" | grep '^[0-9]' | cut -d '/' -f 1 | tr '\n' ',' | sed s/,$//); echo $ports
+nmap -p$ports -sV -sC $target_IP
 ```
 
 ## other tcp scan
