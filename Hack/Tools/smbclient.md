@@ -5,6 +5,7 @@
 ```shell
 $ smbclient -L {target_IP} -U administrator
 $ smbclient -N -L {target_IP}
+$ smbclient --no-pass --list {target_IP}
 ```
 
 ```shell
